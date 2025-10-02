@@ -1,0 +1,127 @@
+body {
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.ring {
+  position: relative;
+  width: 510px; /* Tamaño del anillo */
+  height: 510px; /* Tamaño del anillo */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ring i {
+  position: absolute;
+  inset: 0;
+  border: 2px solid #f2f26b;
+  transition: 0.5s;
+}
+
+.form-container {
+  position: relative;
+  width: 260px; /* Ancho del formulario */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px; /* Aumentar el espacio entre elementos */
+}
+
+.form-container h2 {
+  font-size: 2em; /* Tamaño del título */
+  color: #fff;
+  text-align: center;
+}
+
+.form-container .inputBx {
+  position: relative;
+  width: 100%;
+  margin-bottom: 12px; /* Espacio entre cada input */
+}
+
+.form-container .inputBx input {
+  position: relative;
+  width: 100%;
+  padding: 10px 0px; /* Padding */
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 30px; /* Bordes redondeados */
+  font-size: 1em; /* Tamaño de fuente */
+  color: #fff;
+  box-shadow: none;
+  outline: none;
+  text-align: center; /* Centrar texto */
+}
+
+.form-container .inputBx input[type="submit"] {
+  width: 100%; /* Ancho igual que los inputs */
+  padding: 10px 15px; /* Igual que los demás inputs */
+  background: linear-gradient(45deg, #060719, #55ffe8);
+  border: none;
+  border-radius: 30px; /* Igual que los demás inputs */
+  font-size: 1em; /* Igual que los demás inputs */
+  cursor: pointer;
+}
+
+.form-container .links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px; /* Espacio entre líneas */
+  margin-top: 12px; /* Espacio superior */
+  font-size: 1rem;
+  color: #666; /* Color gris para el texto que no es enlace */
+}
+
+.form-container .links p {
+  margin: 0;
+}
+
+.form-container .links a {
+  color: #0066cc;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Animaciones para el anillo */
+.ring i:nth-child(1) {
+  border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%;
+  animation: animate 6s linear infinite;
+}
+
+.ring i:nth-child(2) {
+  border-radius: 41% 44% 56% 59% / 38% 62% 63% 37%;
+  animation: animate 4s linear infinite;
+}
+
+.ring i:nth-child(3) {
+  border-radius: 41% 44% 56% 59% / 38% 62% 63% 37%;
+  animation: animate2 10s linear infinite;
+}
+
+.ring:hover i {
+  border: 6px solid var(--clr);
+  filter: drop-shadow(0 0 20px var(--clr));
+}
+
+@keyframes animate {
+  0% {
+      transform: rotate(0deg);
+  }
+  100% {
+      transform: rotate(360deg);
+  }
+}
+
+@keyframes animate2 {
+  0% {
+      transform: rotate(360deg);
+  }
+  100% {
+      transform: rotate(0deg);
+  }
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Recuperar Contraseña</title>
+    <link rel="stylesheet" href="recuperar.css">
+</head>
+<body>
+
+<div class="ring">
+    <i style="--clr:#b084cc"></i>  <!-- Morado claro -->
+    <i style="--clr:#ff8243"></i>  <!-- Naranja -->
+    <i style="--clr:#00cfc1"></i>  <!-- Cyan -->
+    <div class="form-container">
+        <h2>Recuperar Contraseña</h2>
+        <form id="formRecuperar" onsubmit="return handleRecuperar(event)">
+            <div class="inputBx">
+                <input type="text" name="login" id="login" placeholder="Usuario" required>
+            </div>
+            <div class="inputBx">
+                <input type="password" name="nueva_password" id="nueva_password" placeholder="Nueva contraseña" required>
+            </div>
+            <div class="inputBx">
+                <input type="password" name="confirmar_password" id="confirmar_password" placeholder="Confirmar contraseña" required>
+            </div>
+            <div class="inputBx">
+                <input type="submit" value="Actualizar Contraseña">
+            </div>
+        </form>
+        <div class="links">
+            <p><a href="../login/prueba.html">Volver al login</a></p>
+        </div>
+        <div id="resultado"></div>
+        <script src="recuperar.js"></script>
+    </div>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <div class="ring">
+        <i style="--clr:#b084cc"></i>  <!-- Morado claro -->
+        <i style="--clr:#ff8243"></i>  <!-- Naranja -->
+        <i style="--clr:#00cfc1"></i>  <!-- Cyan -->
+        <div class="login">
+            <h2>Iniciar Sesión</h2>
+            <form id="formLogin" onsubmit="return handleLogin(event)">
+                <div class="inputBx">
+                    <input type="text" id="login" name="login" placeholder="Usuario" required>
+                    <p> </p>
+                </div>
+                <div class="inputBx">
+                    <input type="password" id="password" name="password" placeholder="Contraseña" required>
+                    <p> </p>
+                </div>
+                <div class="inputBx">
+                    <input type="submit" value="Entrar">
+                </div>
+            </form>
+            <div class="links">
+                <p>¿No tienes cuenta? <a href="../registro/registro.html">Regístrate</a></p>
+                <p><a href="../recuperar/recuperar.html">¿Olvidaste la contraseña?</a></p>
+            </div>
+            <div id="resultado"></div>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+    <script>
+        function handleLogin(event) {
+            event.preventDefault(); // Evita el envío del formulario
+            // Aquí puedes agregar la lógica de autenticación
+            // Si la autenticación es exitosa, redirige a otra página
+            // window.location.href = 'pagina_principal.html'; // Redirige a la página principal
+            document.getElementById('resultado').innerText = 'Iniciando sesión...'; // Mensaje de carga
+        }
+    </script>
+</body>
+</html>
